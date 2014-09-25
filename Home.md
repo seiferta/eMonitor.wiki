@@ -14,10 +14,10 @@ eMonitor ist eine python-basierte Client/Server-Software, mit der Einsatzfaxe au
 
  Starten die Weboberfläche von eMonitor auf dem angegebenen Port
 
-* `python main.py'
-
- eMonitor starten
-
 * `-d`
 
  Nutze Debug-Modus, kein automatischer Restart der Software
+
+* `python main.py`
+
+ eMonitor starten
