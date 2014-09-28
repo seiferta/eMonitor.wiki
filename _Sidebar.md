@@ -1,4 +1,4 @@
-[Home](/seiferta/eMonitor/wiki)
+[Home/Installation](/seiferta/eMonitor/wiki)
 
 [Einsatztypen](/seiferta/eMonitor/wiki/Einsatztypen)
 
