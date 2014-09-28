@@ -9,7 +9,7 @@ Es können verschiedene Erkennungs-Routinen für unterschiedliche Leitstellen ei
 
 im Verzeichnis _/emonitor/modules/alarms/inc/_ liegen die Konverter der verschiedenen Einsatztypen. Diese _Faxchecker_ werden alle von der Klasse _AlarmFaxChecker_ abgeleitet und können direkt über den Admin-Bereich hochgeladen werden.
 
-z.B. _faxcechecker_xyz.py_
+z.B. _faxchecker_xyz.py_
 
     from collections import OrderedDict
     import difflib
