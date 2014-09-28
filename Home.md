@@ -10,7 +10,7 @@ eMonitor ist eine python-basierte Client/Server-Software, mit der Einsatzfaxe au
 
  Nutze den Flask-eigenen Webserver
 
-    -p <port> | -- port <port>
+    -p <port> | --port <port>
 
  Starten die Weboberfläche von eMonitor auf dem angegebenen Port
 
