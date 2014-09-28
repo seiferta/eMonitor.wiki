@@ -1,4 +1,4 @@
-Es können verschiedene Erkennungs-Routinen für unterschiedliche Leitstellen eingebunden werden. Dafür muss nur das Layout der Faxe bekannt sein. Aus dem per OCR erkannten Text können dann die Einsatzdaten zusammenbebaut werden. Um Fehler bei der OCR-Erkennung zu reduzieren, wird beispielsweise die Einsatzadresse über eine Ähnlichkeitsanalyse der gefundenen Adresse im Abgleich mit vorhandenen Straße genutzt. Damit kann über einen definierten Schwellenwert sichergestellt werden, dass Fehler weitestgehend korrigiert werden können.
+Es können verschiedene Erkennungs-Routinen für unterschiedliche Leitstellen eingebunden werden. Dafür muss nur das Layout der Faxe bekannt sein. Aus dem per OCR erkannten Text können dann die Einsatzdaten zusammengebaut werden. Um Fehler bei der OCR-Erkennung zu reduzieren, wird beispielsweise die Einsatzadresse über eine Ähnlichkeitsanalyse der gefundenen Adresse im Abgleich mit vorhandenen Straße genutzt. Damit kann über einen definierten Schwellenwert sichergestellt werden, dass Fehler weitestgehend korrigiert werden können.
 
 ## Aktuell gibt es für folgende Leitstellen Routinen:
 
@@ -7,7 +7,7 @@ Es können verschiedene Erkennungs-Routinen für unterschiedliche Leitstellen ei
 
 ## Funktionsweise
 
-im Verzeichnis _/emonitor/modules/alarms/inc/_ liegen die Konverter der verschiedenen Einsatztypen. Diese _Faxchecker_ werden alle von der Klasse _AlarmFaxChecker_ abgeleitet:
+im Verzeichnis _/emonitor/modules/alarms/inc/_ liegen die Konverter der verschiedenen Einsatztypen. Diese _Faxchecker_ werden alle von der Klasse _AlarmFaxChecker_ abgeleitet und können direkt über den Admin-Bereich hochgeladen werden.
 
 z.B. _faxcechecker_xyz.py_
 
