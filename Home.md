@@ -60,6 +60,12 @@ Anschließend folgt dann die Installation der restlichen Python-Abhängigkeiten 
 
     pip install -r requirements.txt
 
+Unter Windows ist dabei sinnvoll, die beiden Zeilen von *Pillow* und *Reportlab* in der Datei *requirements.txt* auszukommentieren.
+
+    #Pillow==2.5.3
+    ....
+    #reportlab==2.7
+
 Folgende weitere Softwarepakete bzw. Teile davon werden noch benötigt:
 * ImageMagick: convert.exe http://www.imagemagick.org/script/binary-releases.php
 * GhostView: gsprint.exe http://pages.cs.wisc.edu/~ghost/gsview/get50.htm
