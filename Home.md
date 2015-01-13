@@ -30,7 +30,9 @@ Benutzername/Kennwort: _Administrator_/_admin_
 
 Nach der Installation von Python 2.x und pip sind folgende Schritte erforderlich:
 
-    git clone https://github.com/seiferta/eMonitor.git emonitorpip install -r requirements.txt
+    git clone https://github.com/seiferta/eMonitor.git eMonitor 
+
+    pip install -r requirements.txt
 
  Installation von ImageMagick (Wird zur Umwandlung von PDF-Dateien nach PNG benötigt)
 
