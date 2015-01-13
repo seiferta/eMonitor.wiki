@@ -44,6 +44,10 @@ Nach der Installation von Python 2.x und pip sind folgende Schritte erforderlich
 
     apt-get install tesseract-ocr tesseract-ocr-deu
 
+ eMonitor.cfg erzeugen und anpassen
+
+    cp emonitor.cfg.template emonitor.cfg
+
 ## Installation unter Windows
 
 Nach der Installation von Python 2.x und pip sind folgende Schritte erforderlich:
