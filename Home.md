@@ -22,6 +22,10 @@ eMonitor ist eine python-basierte Client/Server-Software, mit der Einsatzfaxe au
 
  eMonitor starten
 
+Anschließend steht die Weboberfläche unter **http://localhost:[port]/** zur Verfügung. Standardmäßig wird Port 5000 verwendet. Zur Konfiguration gibt es eine Administrationsoberfläche unter **http://localhost:[port]/admin**
+
+Benutzername/Kennwort: _Administrator_/_admin_
+
 ## Installation unter Linux
 
 Nach der Installation von Python 2.x und pip sind folgende Schritte erforderlich:
